@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "V1LgNJ8SXEQ=",
+  "dgSpecHash": "cYKZhz6ktmQ=",
   "success": true,
   "projectFilePath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\Backend\\BackEnd.csproj",
   "expectedPackageFiles": [
@@ -48,5 +48,18 @@
     "C:\\Users\\ElFenix\\.nuget\\packages\\system.composition.typedparts\\9.0.0\\system.composition.typedparts.9.0.0.nupkg.sha512",
     "C:\\Users\\ElFenix\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "projectPath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\Backend\\BackEnd.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\Backend\\BackEnd.csproj",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

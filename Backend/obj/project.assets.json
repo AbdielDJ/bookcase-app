@@ -2878,11 +2878,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\backend\\BackEnd.csproj",
+      "projectUniqueName": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\Backend\\BackEnd.csproj",
       "projectName": "BackEnd",
-      "projectPath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\backend\\BackEnd.csproj",
+      "projectPath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\Backend\\BackEnd.csproj",
       "packagesPath": "C:\\Users\\ElFenix\\.nuget\\packages\\",
-      "outputPath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\backend\\obj\\",
+      "outputPath": "D:\\Trabajos\\UNIVERSIDAD\\9no Cuatrimestre\\programacion web 2\\Backend\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2963,7 +2963,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.114/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.116/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -3380,5 +3380,17 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "libraryId": "Microsoft.Bcl.Cryptography",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
