@@ -16,4 +16,9 @@ export const booksRoutes: RouteRecordRaw[] = [
     name: 'book-edit',
     component: () => import('./views/BookFormView.vue'),
   },
+  {
+    path: 'books/:id(\\d+)',
+    name: 'book-detail',
+    component: () => import('./views/BookDetailView.vue'),
+  },
 ]

@@ -13,17 +13,31 @@ async function logout() {
 
 <template>
   <header class="navbar">
-    <strong>📚 Bookcase</strong>
-    <nav>
-      <RouterLink to="/books">Libros</RouterLink>
+    <RouterLink to="/books" class="brand">
+      <span class="brand-name">Bookcase.</span>
+      <span class="brand-subtitle">THE READING CLUB</span>
+    </RouterLink>
+
+    <nav class="main-nav">
+      <RouterLink to="/books">Biblioteca</RouterLink>
       <RouterLink to="/authors">Autores</RouterLink>
     </nav>
+
     <div class="user">
-      <span>{{ auth.user?.name }}</span>
-      <button class="btn-outline" @click="logout">Salir</button>
+      <span class="user-name">{{ auth.user?.name }}</span>
+      <button class="btn-outline" @click="logout">
+        Cerrar sesión
+      </button>
     </div>
   </header>
+
   <main class="container">
     <RouterView />
   </main>
+
+  <footer class="site-footer">
+    <strong>Bookcase.</strong>
+    <p>Every book has a story.</p>
+    <span>© 2026 Bookcase V2</span>
+  </footer>
 </template>
